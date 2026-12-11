@@ -23,7 +23,7 @@
 
 > **Before submitting:** replace every text between `<...>` (username, repository, partner, group, projects, JS features…) with your real data and delete this notice.
 
-*Also available in Catalan: [README.ca.md](README.ca.md)*
+*Also available in Catalan: [README.ca.md](README.catalan.md)*
 
 ## Table of contents
 
