@@ -1,18 +1,19 @@
 # ta05-g05-gonzalezJoel-valyaevAlexander-AsixC1
 
+
 <div align="center">
 
-# Portfoli personal · TA05 Web: HTML, CSS i JavaScript
+# Personal Portfolio · TA05 Web: HTML, CSS and JavaScript
 
-**CFGS Administració de Sistemes Informàtics en Xarxa (ASIX) · Mòduls 0373 · 1665 · 170 · Curs 26/27**
+**CFGS Network Systems Administration (ASIX) · Modules 0373 · 1665 · 170 · Academic year 26/27**
 
-![HTML5](https://img.shields.io/badge/HTML5-semàntic-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-responsiu-1572B6?logo=css3&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-semantic-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-responsive-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black)
 ![GitHub Pages](https://img.shields.io/badge/Deploy-GitHub%20Pages-181717?logo=github&logoColor=white)
-![Estat](https://img.shields.io/badge/estat-lliurat-success)
+![Status](https://img.shields.io/badge/status-submitted-success)
 
-### [Veure el portfoli en directe](https://<usuari>.github.io/<repositori>/)
+### [View the live portfolio](https://<username>.github.io/<repository>/)
 
 *Institut Tecnològic de Barcelona · [itb.cat](https://www.itb.cat/)*
 
@@ -20,132 +21,135 @@
 
 ---
 
-> **Abans de lliurar:** substitueix tots els textos entre `<...>` (usuari, repositori, parella, grup, projectes, funcionalitats JS…) per les teves dades reals i elimina aquest avís.
+> **Before submitting:** replace every text between `<...>` (username, repository, partner, group, projects, JS features…) with your real data and delete this notice.
 
-## Índex
+*Also available in Catalan: [README.ca.md](README.ca.md)*
 
-1. [Descripció](#descripció)
-2. [Autoria](#autoria)
-3. [Demo i enllaços](#demo-i-enllaços)
-4. [Disseny previ](#disseny-previ)
-5. [Estructura del projecte](#estructura-del-projecte)
-6. [Arquitectura HTML](#arquitectura-html)
-7. [Pàgines del web](#pàgines-del-web)
-8. [Funcionalitats JavaScript](#funcionalitats-javascript)
-9. [Formulari de contacte](#formulari-de-contacte)
-10. [Disseny CSS i responsiu](#disseny-css-i-responsiu)
-11. [Accessibilitat i bones pràctiques](#accessibilitat-i-bones-pràctiques)
-12. [Com executar-lo en local](#com-executar-lo-en-local)
-13. [Publicació a GitHub Pages](#publicació-a-github-pages)
-14. [Compliment dels requisits](#compliment-dels-requisits-de-lenunciat)
-15. [Resultats d'aprenentatge treballats](#resultats-daprenentatge-treballats)
-16. [Aportacions personals](#aportacions-personals)
-17. [Recursos i crèdits](#recursos-i-crèdits)
+## Table of contents
+
+1. [Overview](#overview)
+2. [Authors](#authors)
+3. [Demo and links](#demo-and-links)
+4. [Initial design](#initial-design)
+5. [Project structure](#project-structure)
+6. [HTML architecture](#html-architecture)
+7. [Pages](#pages)
+8. [JavaScript features](#javascript-features)
+9. [Contact form](#contact-form)
+10. [CSS and responsive design](#css-and-responsive-design)
+11. [Accessibility and best practices](#accessibility-and-best-practices)
+12. [Running it locally](#running-it-locally)
+13. [Deploying to GitHub Pages](#deploying-to-github-pages)
+14. [Requirements checklist](#requirements-checklist)
+15. [Learning outcomes covered](#learning-outcomes-covered)
+16. [Personal contributions](#personal-contributions)
+17. [Resources and credits](#resources-and-credits)
 
 ---
 
-## Descripció
+## Overview
 
-Aquest repositori conté el **portfoli personal** desenvolupat per a la tasca **TA05 – Web: HTML, CSS** del mòdul *0373 Llenguatge de Marques*.
+This repository contains the **personal portfolio** built for assignment **TA05 – Web: HTML, CSS** of the module *0373 Markup Languages*.
 
-El projecte és un lloc web multipàgina, escrit amb **HTML5 semàntic**, estilitzat amb un **fitxer CSS extern** i amb interactivitat feta amb **JavaScript pur** (sense frameworks), pensat per presentar qui sóc, què sé fer i quins projectes he desenvolupat. Està dissenyat amb enfocament ***mobile-first*** i publicat a **GitHub Pages**.
+The project is a multi-page website written in **semantic HTML5**, styled with an **external CSS file** and made interactive with **vanilla JavaScript** (no frameworks). It presents who I am, what I can do and which projects I have developed. It follows a ***mobile-first*** approach and is published on **GitHub Pages**.
 
-> El treball s'ha fet en parella: l'equip comparteix disseny i funcionalitats, però **cada membre publica el seu portfoli amb les seves pròpies dades**.
+> The work was done in pairs: the team shares the design and features, but **each member publishes their own portfolio with their own data**.
 
-## Autoria
+## Authors
 
-| Rol | Nom | GitHub |
+| Role | Name | GitHub |
 | --- | --- | --- |
-| Autor d'aquest portfoli | **Joel González** | [`@<usuari>`](https://github.com/<usuari>) |
-| Company/a d'equip | `<Nom Cognom>` | [`@<usuari-parella>`](https://github.com/<usuari-parella>) |
+| Author of this portfolio | **Joel González** | [`@<username>`](https://github.com/<username>) |
+| Team partner | `<First Last>` | [`@<partner-username>`](https://github.com/<partner-username>) |
 
-- **Grup de classe:** `<A / B / C / D>`
-- **Formadors:** Javier Amaya · Meritxell Durany
-- **Nom del projecte:** `taXX-gXX-cognomNom-cognomNom-grupDeClasse`
+- **Class group:** `<A / B / C / D>`
+- **Instructors:** Javier Amaya · Meritxell Durany
+- **Project name:** `taXX-gXX-surnameName-surnameName-classGroup`
 
-## Demo i enllaços
+## Demo and links
 
-| Recurs | Enllaç |
+| Resource | Link |
 | --- | --- |
-| Web publicat (URL pública) | `https://<usuari>.github.io/<repositori>/` |
-| Repositori | `https://github.com/<usuari>/<repositori>` |
-| Esbós inicial | [`docs/esbos/`](docs/esbos/) |
-| Arbre d'etiquetes HTML | [Veure a la secció d'arquitectura](#arquitectura-html) |
+| Live website (public URL) | `https://<username>.github.io/<repository>/` |
+| Repository | `https://github.com/<username>/<repository>` |
+| Initial sketch | [`docs/sketches/`](docs/sketches/) |
+| HTML tag tree | [See the architecture section](#html-architecture) |
 
-## Disseny previ
+## Initial design
 
-Abans de programar es va dissenyar l'estructura visual de les pàgines (esbós dibuixat a mà o amb eines tipus Canva).
+Before writing any code, the visual structure of the pages was sketched (by hand or with a tool such as Canva).
 
-| Pàgina principal | Detall de projecte | Llistat de projectes | Contacte |
+| Home page | Project detail | Project list | Contact |
 | :---: | :---: | :---: | :---: |
-| ![Esbós home](docs/esbos/home.png) | ![Esbós detall](docs/esbos/detall.png) | ![Esbós llistat](docs/esbos/llistat.png) | ![Esbós contacte](docs/esbos/contacte.png) |
+| ![Home sketch](docs/sketches/home.png) | ![Detail sketch](docs/sketches/detail.png) | ![List sketch](docs/sketches/list.png) | ![Contact sketch](docs/sketches/contact.png) |
 
-> Nota: afegeix les imatges a `docs/esbos/` o modifica les rutes.
+> Note: add the images to `docs/sketches/` or adjust the paths.
 
-## Estructura del projecte
+## Project structure
 
 ```text
-taXX-gXX-cognomNom-cognomNom-grupDeClasse/
+taXX-gXX-surnameName-surnameName-classGroup/
 │
-├── index.html                  # Pàgina principal (home + 2 projectes destacats)
+├── index.html                  # Home page (intro + 2 featured projects)
 ├── README.md
+├── README.ca.md
 │
 ├── pages/
-│   ├── projecte-1.html         # Detall del projecte destacat 1
-│   ├── projecte-2.html         # Detall del projecte destacat 2
-│   ├── projectes.html          # Llistat de tots els projectes
-│   └── contacte.html           # Formulari de contacte
+│   ├── project-1.html          # Detail of featured project 1
+│   ├── project-2.html          # Detail of featured project 2
+│   ├── projects.html           # List of all projects
+│   └── contact.html            # Contact form
 │
 ├── css/
-│   └── style.css               # Full d'estils extern únic
+│   └── style.css               # Single external stylesheet
 │
 ├── js/
-│   └── main.js                 # Funcionalitats JavaScript
+│   └── main.js                 # JavaScript features
 │
-├── img/                        # Logo, fotos i captures dels projectes
+├── img/                        # Logo, photos and project screenshots
 │
 └── docs/
-    └── esbos/                  # Esbós inicial i arbre d'etiquetes
+    └── sketches/               # Initial sketch and tag tree
 ```
 
-> Ajusta l'arbre perquè coincideixi exactament amb la teva carpeta final.
+> Adjust the tree so it matches your final folder exactly.
 
-## Arquitectura HTML
+## HTML architecture
 
-Totes les pàgines usen **etiquetes semàntiques** i comparteixen la mateixa capçalera i peu de pàgina per garantir coherència.
+Every page uses **semantic tags** and shares the same header and footer to keep the site consistent.
 
-### Esquelet de la pàgina principal
+### Home page skeleton
 
-| Bloc | Etiqueta | Contingut |
+| Block | Tag | Content |
 | --- | --- | --- |
-| Metadades | `<head>` | `charset`, `viewport`, `description`, `author`, títol, enllaç a `style.css` |
-| Capçalera | `<header>` | Logo + menú de navegació (`<nav>`) |
-| Contingut | `<main>` | `<section>`, `<article>` i `<aside>` |
-| Peu | `<footer>` | Copyright i xarxes socials |
+| Metadata | `<head>` | `charset`, `viewport`, `description`, `author`, title, link to `style.css` |
+| Header | `<header>` | Logo + navigation menu (`<nav>`) |
+| Content | `<main>` | `<section>`, `<article>` and `<aside>` |
+| Footer | `<footer>` | Copyright and social links |
 
-### Arbre de jerarquia d'etiquetes (arrel: `<main>` de la pàgina principal)
+### HTML tag hierarchy tree (root: `<main>` of the home page)
 
 ```mermaid
 graph TD
     main[main]
-    main --> s1[section#presentacio]
-    main --> s2[section#projectes-destacats]
-    main --> s3[section#habilitats]
-    main --> a1[aside#contacte-rapid]
+    main --> s1[section#intro]
+    main --> s2[section#featured-projects]
+    main --> s3[section#skills]
+    main --> a1[aside#quick-contact]
 
     s1 --> h1[h1]
     s1 --> p1[p]
     s1 --> img1[img]
 
     s2 --> h2[h2]
-    s2 --> art1[article.projecte]
-    s2 --> art2[article.projecte]
+    s2 --> art1[article.project]
+    s2 --> art2[article.project]
     art1 --> t1[h3]
     art1 --> d1[p]
-    art1 --> l1["a.btn → detall"]
+    art1 --> l1["a.btn → detail"]
     art2 --> t2[h3]
     art2 --> d2[p]
-    art2 --> l2["a.btn → detall"]
+    art2 --> l2["a.btn → detail"]
 
     s3 --> h2b[h2]
     s3 --> ul[ul > li]
@@ -154,186 +158,186 @@ graph TD
     a1 --> la["a.btn"]
 ```
 
-> Nota: edita el diagrama perquè reflecteixi l'arbre real que vas treballar prèviament.
+> Note: edit the diagram so it reflects the real tree you worked out beforehand.
 
-## Pàgines del web
+## Pages
 
-| # | Pàgina | Fitxer | Descripció |
+| # | Page | File | Description |
 | --- | --- | --- | --- |
-| 1 | **Inici** | `index.html` | Presentació personal i **2 projectes destacats**, cadascun enllaçat al seu detall. |
-| 2 | **Projecte destacat 1** | `pages/projecte-1.html` | Descripció completa: objectiu, tecnologies, captures i resultat. |
-| 3 | **Projecte destacat 2** | `pages/projecte-2.html` | Descripció completa: objectiu, tecnologies, captures i resultat. |
-| 4 | **Tots els projectes** | `pages/projectes.html` | Llistat complet; els **dos primers** enllacen a la seva pàgina de detall. |
-| 5 | **Contacte** | `pages/contacte.html` | Formulari amb validació de dades. |
+| 1 | **Home** | `index.html` | Personal introduction and **2 featured projects**, each linked to its detail page. |
+| 2 | **Featured project 1** | `pages/project-1.html` | Full description: goal, technologies, screenshots and outcome. |
+| 3 | **Featured project 2** | `pages/project-2.html` | Full description: goal, technologies, screenshots and outcome. |
+| 4 | **All projects** | `pages/projects.html` | Complete list; the **first two** link to their detail page. |
+| 5 | **Contact** | `pages/contact.html` | Form with data validation. |
 
-### Projectes destacats
+### Featured projects
 
-1. **`<Nom del projecte 1>`** – `<descripció breu>` · Tecnologies: `<...>`
-2. **`<Nom del projecte 2>`** – `<descripció breu>` · Tecnologies: `<...>`
+1. **`<Project 1 name>`** – `<short description>` · Technologies: `<...>`
+2. **`<Project 2 name>`** – `<short description>` · Technologies: `<...>`
 
-## Funcionalitats JavaScript
+## JavaScript features
 
-El projecte implementa **tres funcionalitats** en JavaScript pur (`js/main.js`):
+The project implements **three features** in vanilla JavaScript (`js/main.js`):
 
-| # | Funcionalitat | Descripció | Tècnica |
+| # | Feature | Description | Technique |
 | --- | --- | --- | --- |
-| 1 | `<Mode clar / fosc>` | Canvia el tema del web i recorda la preferència. | `classList.toggle`, `localStorage` |
-| 2 | `<Menú hamburguesa>` | Obre i tanca el menú de navegació en mòbil. | Esdeveniments `click`, `aria-expanded` |
-| 3 | `<Validació del formulari>` | Valida les dades abans d'enviar i mostra errors. | Expressions regulars, `addEventListener` |
+| 1 | `<Light / dark mode>` | Switches the site theme and remembers the preference. | `classList.toggle`, `localStorage` |
+| 2 | `<Hamburger menu>` | Opens and closes the navigation menu on mobile. | `click` events, `aria-expanded` |
+| 3 | `<Form validation>` | Validates the data before sending and shows errors. | Regular expressions, `addEventListener` |
 
-> Substitueix les files per les funcionalitats que has implementat realment (altres idees: filtre de projectes per categoria, botó «tornar a dalt», comptador animat, galeria amb *lightbox*, typewriter…).
+> Replace the rows with the features you actually implemented (other ideas: project filter by category, back-to-top button, animated counter, lightbox gallery, typewriter effect…).
 
-## Formulari de contacte
+## Contact form
 
-El formulari valida les dades **tant amb atributs HTML5 com amb JavaScript**:
+The form validates data **with both HTML5 attributes and JavaScript**:
 
-| Camp | Control | Patró / Regla |
+| Field | Control | Pattern / Rule |
 | --- | --- | --- |
-| Nom | `required`, `minlength` | Només lletres i espais: `^[A-Za-zÀ-ÿ·'\s]{2,50}$` |
-| Correu electrònic | `type="email"`, `required` | `^[^\s@]+@[^\s@]+\.[^\s@]{2,}$` |
-| Telèfon (opcional) | `type="tel"`, `pattern` | `^(\+34)?[6-9][0-9]{8}$` |
-| Assumpte | `required` | Entre 3 i 80 caràcters |
-| Missatge | `required`, `minlength` | Mínim 10 caràcters |
-| Privacitat | `checkbox required` | Cal acceptar-la per enviar |
+| Name | `required`, `minlength` | Letters and spaces only: `^[A-Za-zÀ-ÿ·'\s]{2,50}$` |
+| Email | `type="email"`, `required` | `^[^\s@]+@[^\s@]+\.[^\s@]{2,}$` |
+| Phone (optional) | `type="tel"`, `pattern` | `^(\+34)?[6-9][0-9]{8}$` |
+| Subject | `required` | Between 3 and 80 characters |
+| Message | `required`, `minlength` | At least 10 characters |
+| Privacy | `checkbox required` | Must be accepted to submit |
 
-Els errors es mostren en línia, sota cada camp, amb missatges clars i accessibles (`aria-live`).
+Errors are shown inline, below each field, with clear and accessible messages (`aria-live`).
 
-## Disseny CSS i responsiu
+## CSS and responsive design
 
-Un únic fitxer extern: [`css/style.css`](css/style.css).
+A single external file: [`css/style.css`](css/style.css).
 
-- **Variables CSS** (`:root`) per a colors, tipografia i espaiats.
-- Estils definits per a **títols, paràgrafs, botons, formularis, llistes i imatges**.
-- Ús de **colors, tipografies, marges, paddings i posicionament** (Flexbox i/o Grid).
-- **Enllaços amb aspecte de botó** que canvien en passar el cursor (`:hover`) i en rebre focus (`:focus-visible`); són els que porten a les pàgines de detall.
-- **Disseny responsiu** amb enfocament *mobile-first* i *media queries*:
+- **CSS variables** (`:root`) for colors, typography and spacing.
+- Styles defined for **headings, paragraphs, buttons, forms, lists and images**.
+- Use of **colors, typography, margins, padding and positioning** (Flexbox and/or Grid).
+- **Links styled as buttons** that change on hover (`:hover`) and on focus (`:focus-visible`); they are the ones that lead to the detail pages.
+- **Responsive design** using a *mobile-first* approach and *media queries*:
 
-| Dispositiu | Rang | Comportament |
+| Device | Range | Behavior |
 | --- | --- | --- |
-| Mòbil | < 600 px | Una columna, menú desplegable |
-| Tauleta | 600 – 992 px | Targetes en dues columnes |
-| Escriptori | > 992 px | Disseny complet, menú horitzontal |
+| Mobile | < 600 px | Single column, collapsible menu |
+| Tablet | 600 – 992 px | Cards in two columns |
+| Desktop | > 992 px | Full layout, horizontal menu |
 
-## Accessibilitat i bones pràctiques
+## Accessibility and best practices
 
-- Etiquetes semàntiques a **totes** les pàgines (`header`, `nav`, `main`, `section`, `article`, `aside`, `footer`).
-- Atribut `alt` descriptiu a totes les imatges.
-- Jerarquia correcta de títols (un sol `<h1>` per pàgina).
-- Contrast de colors suficient i navegació completa per teclat.
-- `<label>` associat a cada camp del formulari.
-- Codi indentat, comentat i amb noms de classes coherents.
-- Validat amb [W3C Markup Validator](https://validator.w3.org/) i [W3C CSS Validator](https://jigsaw.w3.org/css-validator/).
+- Semantic tags on **all** pages (`header`, `nav`, `main`, `section`, `article`, `aside`, `footer`).
+- Descriptive `alt` attribute on every image.
+- Correct heading hierarchy (a single `<h1>` per page).
+- Sufficient color contrast and full keyboard navigation.
+- A `<label>` associated with every form field.
+- Indented, commented code with consistent class names.
+- Validated with the [W3C Markup Validator](https://validator.w3.org/) and the [W3C CSS Validator](https://jigsaw.w3.org/css-validator/).
 
-| Comprovació | Resultat |
+| Check | Result |
 | --- | --- |
-| Validador HTML (W3C) | Sense errors |
-| Validador CSS (W3C) | Sense errors |
-| Lighthouse (Rendiment / Accessibilitat / SEO) | `<xx>` / `<xx>` / `<xx>` |
+| HTML validator (W3C) | No errors |
+| CSS validator (W3C) | No errors |
+| Lighthouse (Performance / Accessibility / SEO) | `<xx>` / `<xx>` / `<xx>` |
 
-## Com executar-lo en local
+## Running it locally
 
-**Requisits:** un navegador modern, [Visual Studio Code](https://code.visualstudio.com/) i l'extensió **Live Server**.
+**Requirements:** a modern browser, [Visual Studio Code](https://code.visualstudio.com/) and the **Live Server** extension.
 
 ```bash
-# 1. Clona el repositori
-git clone https://github.com/<usuari>/<repositori>.git
+# 1. Clone the repository
+git clone https://github.com/<username>/<repository>.git
 
-# 2. Entra a la carpeta
-cd <repositori>
+# 2. Enter the folder
+cd <repository>
 
-# 3. Obre-la amb VS Code
+# 3. Open it in VS Code
 code .
 ```
 
-4. Fes clic dret sobre `index.html` → **Open with Live Server**.
-5. El navegador s'obrirà a `http://127.0.0.1:5500/`.
+4. Right-click `index.html` → **Open with Live Server**.
+5. The browser will open at `http://127.0.0.1:5500/`.
 
-> També es pot obrir `index.html` directament al navegador, però Live Server recarrega els canvis automàticament.
+> You can also open `index.html` directly in the browser, but Live Server reloads changes automatically.
 
-## Publicació a GitHub Pages
+## Deploying to GitHub Pages
 
-1. Puja el projecte al repositori (`git add . && git commit -m "Lliurament TA05" && git push`).
-2. A GitHub: **Settings → Pages**.
-3. A *Build and deployment*, selecciona **Deploy from a branch**.
-4. Tria la branca `main` i la carpeta `/ (root)`, i desa.
-5. Al cap d'un parell de minuts el web estarà disponible a:
+1. Push the project to the repository (`git add . && git commit -m "TA05 submission" && git push`).
+2. On GitHub, go to **Settings → Pages**.
+3. Under *Build and deployment*, select **Deploy from a branch**.
+4. Choose the `main` branch and the `/ (root)` folder, then save.
+5. After a couple of minutes the site will be available at:
 
 ```text
-https://<usuari>.github.io/<repositori>/
+https://<username>.github.io/<repository>/
 ```
 
-## Compliment dels requisits de l'enunciat
+## Requirements checklist
 
-### Contingut mínim
+### Minimum content
 
-- [x] Pàgina principal amb informació general i **2 projectes destacats**
-- [x] Cada projecte destacat enllaça a una **pàgina de detall** amb descripció
-- [x] Pàgina amb el **llistat de tots els projectes** (els dos primers enllaçats al seu detall)
-- [x] **Formulari de contacte** amb control de dades (patrons)
-- [x] **3 funcionalitats JavaScript**
+- [x] Home page with general information and **2 featured projects**
+- [x] Each featured project links to a **detail page** with its description
+- [x] Page with the **list of all projects** (the first two linked to their detail page)
+- [x] **Contact form** with data validation (patterns)
+- [x] **3 JavaScript features**
 
-### Estructura HTML
+### HTML structure
 
-- [x] `<head>` amb dades **META**
-- [x] `<header>` amb logo i menú de navegació
-- [x] `<main>` amb `<section>`, `<article>` i `<aside>`
-- [x] `<footer>` amb copyright o xarxes socials
-- [x] Capçalera i peu de pàgina reutilitzats a les altres pàgines
-- [x] Etiquetes semàntiques a totes les pàgines
+- [x] `<head>` with **META** data
+- [x] `<header>` with logo and navigation menu
+- [x] `<main>` with `<section>`, `<article>` and `<aside>`
+- [x] `<footer>` with copyright or social links
+- [x] Header and footer reused on the other pages
+- [x] Semantic tags on all pages
 
 ### CSS
 
-- [x] Fitxer extern `style.css`
-- [x] Estils per a títols, paràgrafs, botons i formularis
-- [x] Colors, tipografies, marges, paddings i posicionament
-- [x] Enllaços tipus botó amb efecte `:hover`
-- [x] Disseny **responsiu** (ordinador i mòbil)
+- [x] External `style.css` file
+- [x] Styles for headings, paragraphs, buttons and forms
+- [x] Colors, typography, margins, padding and positioning
+- [x] Button-style links with a `:hover` effect
+- [x] **Responsive** design (desktop and mobile)
 
-### Lliurament (Classroom)
+### Submission (Classroom)
 
-- [x] URL pública del web publicat
-- [x] Carpeta `taXX-gXX-cognomNom-cognomNom-grupDeClasse.zip`
-- [x] Enllaç al repositori Git
-- [x] `README` coherent amb el projecte *(aquest fitxer)*
-- [x] Esbós / dibuix inicial de la pàgina
-- [x] Arbre d'etiquetes HTML treballat prèviament
-- [ ] Presentació tècnica (màx. **4 minuts** per equip)
+- [x] Public URL of the published site
+- [x] Folder `taXX-gXX-surnameName-surnameName-classGroup.zip`
+- [x] Link to the Git repository
+- [x] Coherent `README` for the project *(this file)*
+- [x] Initial sketch of the page
+- [x] HTML tag tree prepared beforehand
+- [ ] Technical presentation (max. **4 minutes** per team)
 
-## Resultats d'aprenentatge treballats
+## Learning outcomes covered
 
-| RA | Descripció | Com es treballa en aquest projecte |
+| LO | Description | How it is covered in this project |
 | --- | --- | --- |
-| **RA1** | Reconèixer característiques dels llenguatges de marques | Anàlisi i interpretació del codi HTML/CSS propi |
-| **RA2** | Transmissió i presentació d'informació al web | Estructura semàntica de documents i identificació d'elements |
-| **RA3** | Accedir i manipular documents web amb llenguatges de guions de client | Manipulació del DOM amb JavaScript |
-| **RA4** | Validació de documents | Validació amb W3C i patrons al formulari |
+| **LO1** | Recognize the characteristics of markup languages | Analysis and interpretation of my own HTML/CSS code |
+| **LO2** | Use markup languages to transmit and present information on the web | Semantic document structure and element identification |
+| **LO3** | Access and manipulate web documents with client-side scripting | DOM manipulation with JavaScript |
+| **LO4** | Set up document validation mechanisms | W3C validation and form patterns |
 
-**Capacitats transversals (30 %):** autonomia, innovació, organització del treball, responsabilitat i treball en equip.
+**Transversal skills (30 %):** autonomy, innovation, work organization, responsibility and teamwork.
 
-## Aportacions personals
+## Personal contributions
 
-Més enllà del contingut mínim, s'han afegit les millores següents:
+Beyond the minimum content, the following improvements were added:
 
-- `<Mode fosc amb persistència>`
-- `<Animacions suaus en aparèixer els elements>`
-- `<Secció de habilitats amb barres de progrés>`
-- `<Una altra millora pròpia>`
+- `<Dark mode with persistence>`
+- `<Smooth animations as elements appear>`
+- `<Skills section with progress bars>`
+- `<Another personal improvement>`
 
-## Recursos i crèdits
+## Resources and credits
 
-- [MDN Web Docs](https://developer.mozilla.org/ca/) – referència HTML, CSS i JS
-- [W3C Validator](https://validator.w3.org/) – validació del codi
-- [GitHub Pages](https://pages.github.com/) – allotjament
-- [Google Fonts](https://fonts.google.com/) – tipografies `<nom de la font>`
-- Icones: `<Font Awesome / Heroicons / ...>`
-- Imatges: `<font o autoria>`
+- [MDN Web Docs](https://developer.mozilla.org/en-US/) – HTML, CSS and JS reference
+- [W3C Validator](https://validator.w3.org/) – code validation
+- [GitHub Pages](https://pages.github.com/) – hosting
+- [Google Fonts](https://fonts.google.com/) – typefaces `<font name>`
+- Icons: `<Font Awesome / Heroicons / ...>`
+- Images: `<source or author>`
 
 ---
 
 <div align="center">
 
-**Joel González** · ASIX · Institut Tecnològic de Barcelona · Curs 2026/27
+**Joel González** · ASIX · Institut Tecnològic de Barcelona · Academic year 2026/27
 
-`<correu>` · [GitHub](https://github.com/<usuari>) · [LinkedIn](https://linkedin.com/in/<usuari>)
+`<email>` · [GitHub](https://github.com/<username>) · [LinkedIn](https://linkedin.com/in/<username>)
 
 </div>
