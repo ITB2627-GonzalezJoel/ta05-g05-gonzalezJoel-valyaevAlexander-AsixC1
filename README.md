@@ -338,6 +338,7 @@ Beyond the minimum content, the following improvements were added:
 
 **Joel González** · ASIX · Institut Tecnològic de Barcelona · Academic year 2026/27
 
-`<email>` · [GitHub](https://github.com/<username>) · [LinkedIn](https://linkedin.com/in/<username>)
+`<email>` · [GitHub](https://github.com/ITB2627-GonzalezJoel
+) · [LinkedIn](https://linkedin.com/in/<username>)
 
 </div>
